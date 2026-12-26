@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Generated application output
+dist/
+**/dist/
+coverage/
+**/coverage/
+.vite/
+.npm-cache/
+
+# Environment files (commit templates only)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# CodeZero internal task-tracking files
+.code0/
