@@ -213,55 +213,55 @@ The backend tests use an isolated MongoDB test environment. The initial run may 
 
 Managers and employees sign in with their assigned credentials.
 
-![Sign-in page](screenshots/login.png)
+![Sign-in page](Screenshots/login.png)
 
 ### **7.2 Manager dashboard**
 
 The manager can open employee records, the team schedule and replacement approvals from one workspace.
 
-![Manager dashboard](screenshots/manager-dashboard.png)
+![Manager dashboard](Screenshots/manager-dashboard.png)
 
 ### **7.3 Employee management**
 
 Managers maintain employee IDs, departments, skills and weekly hour limits.
 
-![Employee management](screenshots/employees.png)
+![Employee management](Screenshots/employees.png)
 
 ### **7.4 Team schedule**
 
 The weekly calendar groups assigned shifts by day. Use the week arrows to find future assignments.
 
-![Team schedule](screenshots/team-schedule.png)
+![Team schedule](Screenshots/team-schedule.png)
 
 ### **7.5 Employee dashboard**
 
 Employees can review their own schedule and access their replacement requests.
 
-![Employee dashboard](screenshots/employee-dashboard.png)
+![Employee dashboard](Screenshots/employee-dashboard.png)
 
 ### **7.6 Requesting a replacement**
 
 The assigned employee chooses an upcoming shift and requests cover.
 
-![Requesting a replacement](screenshots/replacement-request.png)
+![Requesting a replacement](Screenshots/replacement-request.png)
 
 ### **7.7 Incoming replacement requests**
 
 An eligible colleague reviews the offer and can accept or decline it. Acceptance sends the request to the manager for review.
 
-![Incoming replacement requests](screenshots/incoming-request.png)
+![Incoming replacement requests](Screenshots/incoming-request.png)
 
 ### **7.8 Workload analytics**
 
 The chart compares scheduled hours with each employee’s weekly capacity.
 
-![Workload analytics](screenshots/analytics.png)
+![Workload analytics](Screenshots/analytics.png)
 
 ### **7.9 Notifications**
 
 The inbox lists schedule and replacement updates and lets the user mark them as read.
 
-![Notifications](screenshots/notifications.png)
+![Notifications](Screenshots/notifications.png)
 
 ### **7.10 Short demonstration**
 
