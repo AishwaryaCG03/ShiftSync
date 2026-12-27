@@ -7,10 +7,11 @@
     "server"
   ],
   "scripts": {
-    "dev": "concurrently -n client,server -c cyan,green \"npm.cmd --workspace client run dev\" \"npm.cmd --workspace server run dev\"",
-    "build": "npm.cmd --workspace client run build",
-    "test": "npm.cmd --workspace server run test",
-    "start": "npm.cmd --workspace server run start"
+    "dev": "concurrently -n client,server -c cyan,green \"npm --workspace client run dev\" \"npm --workspace server run dev\"",
+    "build": "npm --workspace client run build",
+    "test": "npm --workspace server run test",
+    "start": "npm --workspace server run start",
+    "seed:manager": "npm --workspace server run seed:manager"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"

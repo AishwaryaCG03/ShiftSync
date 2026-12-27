@@ -1,0 +1,8 @@
+process.env.NODE_ENV = 'test'
+process.env.JWT_SECRET = 'test-jwt-secret-that-is-long-enough-to-be-safe'
+process.env.CSRF_COOKIE_SECRET = 'test-csrf-secret-that-is-long-enough-to-be-safe'
+process.env.JWT_EXPIRES_IN = '1d'
+process.env.AUTH_COOKIE_MAX_AGE_MS = '86400000'
+process.env.AUTH_COOKIE_SAME_SITE = 'lax'
+process.env.AUTH_RATE_LIMIT_WINDOW_MS = '900000'
+process.env.AUTH_RATE_LIMIT_MAX = '1000'

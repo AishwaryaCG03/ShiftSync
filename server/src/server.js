@@ -1,9 +1,10 @@
 const path = require('path')
 const dotenv = require('dotenv')
-const app = require('./app')
-const { connectDatabase } = require('./config/database')
 
 dotenv.config({ path: path.resolve(__dirname, '../.env') })
+
+const app = require('./app')
+const { connectDatabase, disconnectDatabase } = require('./config/database')
 
 function startServer() {
   const port = Number(process.env.PORT) || 5000
@@ -12,6 +13,15 @@ function startServer() {
   })
 
   connectDatabase()
+
+  const shutdown = async () => {
+    server.close(async () => {
+      await disconnectDatabase()
+      process.exit(0)
+    })
+  }
+  process.once('SIGINT', shutdown)
+  process.once('SIGTERM', shutdown)
 
   return server
 }
